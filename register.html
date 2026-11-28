@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daftar - Taskify</title>
+<link rel="stylesheet" href="CSS/auth.css">
+</head>
+<body class="auth-body">
+
+<div class="auth-shell single-column">
+
+    <main class="auth-panel">
+        <div class="auth-card">
+            <h2>Buat akun baru</h2>
+            <p class="auth-sub">Isi data di bawah ini, hanya butuh beberapa detik.</p>
+
+            <form id="register-form" novalidate>
+                <div class="field">
+                    <label for="register-name">Nama lengkap</label>
+                    <input type="text" id="register-name" name="name" placeholder="Nama kamu" autocomplete="name" required>
+                </div>
+
+                <div class="field">
+                    <label for="register-email">Email</label>
+                    <input type="email" id="register-email" name="email" placeholder="nama@kampus.ac.id" autocomplete="email" required>
+                </div>
+
+                <div class="field">
+                    <label for="register-password">Kata sandi</label>
+                    <span class="pw-wrap">
+                        <input type="password" id="register-password" name="password" placeholder="Minimal 6 karakter" autocomplete="new-password" required>
+                        <button type="button" class="pw-toggle" data-target="register-password" aria-label="Tampilkan kata sandi">Lihat</button>
+                    </span>
+                    <div class="strength" id="password-strength"><i></i><i></i><i></i><i></i></div>
+                    <div class="strength-label" id="password-strength-label">Minimal 6 karakter</div>
+                </div>
+
+                <div class="field">
+                    <label for="register-confirm">Konfirmasi kata sandi</label>
+                    <span class="pw-wrap">
+                        <input type="password" id="register-confirm" name="confirm" placeholder="Ulangi kata sandi" autocomplete="new-password" required>
+                        <button type="button" class="pw-toggle" data-target="register-confirm" aria-label="Tampilkan kata sandi">Lihat</button>
+                    </span>
+                </div>
+
+                <label class="checkbox-row" for="register-agree">
+                    <input type="checkbox" id="register-agree">
+                    <span>Saya mengerti data akun hanya tersimpan di browser ini.</span>
+                </label>
+
+                <p class="auth-error" id="register-error" role="alert"></p>
+
+                <button type="submit" class="auth-submit" id="register-submit">Daftar</button>
+            </form>
+
+            <p class="auth-switch">Sudah punya akun? <a href="login.html">Masuk di sini</a></p>
+            <p class="auth-footnote">Kata sandi disimpan dalam bentuk hash, bukan teks asli.</p>
+        </div>
+    </main>
+
+</div>
+
+<script src="JS/auth.js"></script>
+</body>
+</html>
